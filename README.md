@@ -2,7 +2,7 @@
 
 A responsive, 3D animated personal portfolio website built with plain HTML, CSS and JavaScript.
 
-**Live site:** https://abhaykumar45-bit.github.io/
+**Live site:** https://github.com/07abhay.github.io/
 
 ## About
 
@@ -53,7 +53,7 @@ I'm Abhay Kumar, a B.Tech Computer Science and Engineering student from Hyderaba
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/abhaykumar45-bit/abhaykumar45-bit.github.io.git
+   git clone https://github.com/07abhay/https://github.com/07abhay.github.io.git
    ```
 2. Open the folder and double-click `index.html`, or serve it locally:
    ```bash
@@ -74,14 +74,14 @@ An internet connection is needed for Three.js and Google Fonts, which load from 
 
 **Excel Sales Performance Dashboard**: an Excel-based sales dashboard built with formulas, Pivot Tables and charts to analyse sales performance and key business metrics.
 
-- Live project: https://abhaykumar45-bit.github.io/Excel-Dashboard/
-- Source: https://github.com/abhaykumar45-bit/Excel-Dashboard
+- Live project:https://github.com/07abhay/Excel-Dashboard/
+- Source: https://github.com/07abhay/Excel-Dashboard
 
 ## Contact
 
 - Email: abhayganesh45@gmail.com
 - LinkedIn: https://www.linkedin.com/in/abhay-kumar-323671453
-- GitHub: https://github.com/abhaykumar45-bit
+- GitHub: https://github.com/07abhay
 
 ## License
 
